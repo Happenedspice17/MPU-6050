@@ -27,16 +27,10 @@ Sketches para leer el giroscopio/acelerómetro MPU-6050 desde Arduino, basados e
 ## 🔌 Conexión
 ```mermaid
 flowchart LR
-  subgraph MPU[MPU-6050]
-    V[3.3V] --- G[GND] --- SDA --- SCL
-  end
-  subgraph ARD[Arduino]
-    V2[3.3V] --- G2[GND] --- A4 --- A5
-  end
-  V -.-> V2
-  G -.-> G2
-  SDA -.-> A4
-  SCL -.-> A5
+  V[MPU 3.3V] --> V2[Arduino 3.3V]
+  SDA[MPU SDA] --> A4[Arduino A4]
+  SCL[MPU SCL] --> A5[Arduino A5]
+  G[MPU GND] --> G2[Arduino GND]
 ```
 | MPU-6050 | Arduino |
 |---|---|
