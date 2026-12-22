@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 Sketches de Arduino para el MPU-6050 (ene 2023): `Example/` (básico y con cuaterniones) y la librería en `Libraries/`. Proyecto archivado: solo mantenimiento.
 
